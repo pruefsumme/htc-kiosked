@@ -12,19 +12,15 @@ on, appear on the minutes card.
 
 ## Install
 
-The theme must live at `views/shell/themes/htc`, because the image paths in
-`index.tsx` include that folder.
+This is an optional add-on. From a clone of kiosked:
 
 ```sh
-git submodule add https://github.com/pruefsumme/htc-kiosked views/shell/themes/htc
+git clone https://github.com/pruefsumme/htc-kiosked views/shell/themes/htc
 ```
 
-Then register it in two places:
-
-- `views/shell/themes/index.ts`: `import htc from "./htc/index.tsx";` and add `htc` to `THEMES`
-- `views/shell/pocket.host.config.ts`: `import htc from "./themes/htc/fonts.ts";` and add `htc` to `THEME_FONTS`
-
-Pick it under **Settings → Theme → Flip clock**.
+The folder name must be `htc`, because the image paths in `index.tsx` include
+it. Run `kiosked deploy` or `kiosked dev views/shell` again, then pick it under
+**Settings → Theme → Flip clock**. To remove it, delete the folder and rebuild.
 
 ## Files
 
